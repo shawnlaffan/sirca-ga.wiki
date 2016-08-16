@@ -1,4 +1,4 @@
-= Publications using Sirca =
+# Publications using Sirca #
 
   *    Doran, R.J. & Laffan, S.W. (2005) Simulating the spatial dynamics of foot and mouth disease outbreaks in feral pigs and livestock in Queensland, Australia, using a Susceptible-Infected-Recovered Cellular Automata model. Preventive Veterinary Medicine, 70, 133-152. http://dx.doi.org/10.1016/j.prevetmed.2005.03.002
 
